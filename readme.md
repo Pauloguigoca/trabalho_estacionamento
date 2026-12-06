@@ -21,19 +21,7 @@ Apenas bibliotecas padrão do C são utilizadas (`stdio.h`, `stdlib.h`, `stdbool
 Na pasta raiz do projeto, execute:
 
 ```bash
-make
-```
-
-Caso prefira compilar manualmente sem o `make`:
-
-```bash
-gcc -Wall -Wextra -pedantic -std=c11 -Iinclude src/arvore_rn.c src/tabela_hash.c src/fila.c src/estacionamento.c apps/main.c -o estacionamento
-```
-
-Se o `make` apresentar aviso de data de modificação no futuro após extrair o arquivo compactado, execute antes de compilar:
-
-```bash
-find . -exec touch {} +
+make all
 ```
 
 ## Como executar e limpar
